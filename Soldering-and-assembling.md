@@ -11,7 +11,7 @@ During soldering try to solder small SMD components first. To overcome most of t
 
 * Solder **U1** (STM32F103CBT6) IC first. 
 * **C3**, **C4**, **C9**, **R1**, **C6**, **C8**, **R13**, **R14**.
-* **J2** header.
+* **J2** pin header.
 * **Y2** - 8.00MHz crystal.
 
 After soldering above components, connect "[_ST-Link V2 programmer_](https://www.adafruit.com/product/2548)" to the **J2** terminal and flash the **U1** MCU. The programming procedure is described in the following section of the documentation.
