@@ -1,3 +1,5 @@
+Following tables contain components required to assemble the USB display module. To overcome the PCB manufacturing cost and reduce the board size we employ many surface-mounted components into this module. 
+
 | Reference designator                                          | Value                                | Quantity | Notes            |
 |---------------------------------------------------------------|--------------------------------------|----------|------------------|
 | C1, C2                                                        | 100pF                                | 2        | SMD 0805 Package |
@@ -15,3 +17,8 @@
 | J1                                                            | USB female type B vertical connector | 1        |                  |
 | J2                                                            | 2.54mm - 4pin vertical pin header    | 1        |                  |
 | J3                                                            | 2.54mm - 4pin vertical pin header    | 1        |                  |
+
+## Semiconductor components
+
+This section contains a list of semiconductor components used in the USB display module. Most of these components can replace with substitute components.
+
