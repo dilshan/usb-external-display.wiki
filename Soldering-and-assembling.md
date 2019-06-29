@@ -9,10 +9,23 @@ Following tools are necessary to assemble the seven segment display module:
 
 During soldering try to solder small SMD components first. To overcome most of the problems we recommend to solder this board in the following order:
 
-* Solder U1 (STM32F103CBT6) IC first. 
-* Next solder C4, C3, C9, R1, C8, C6, R13, R14
-* Solder J2 header
+* Solder **U1** (STM32F103CBT6) IC first. 
+* **C3**, **C4**, **C9**, **R1**, **C6**, **C8**, **R13**, **R14**.
+* **J2** header.
+* **Y2** - 8.00MHz crystal.
 
-After soldering above components, connect "ST-Link V2 programmer" to the J2 terminal and flash the U1 MCU. The programming procedure is described in the following section of the documentation.
+After soldering above components, connect "_ST-Link V2 programmer_" to the **J2** terminal and flash the **U1** MCU. The programming procedure is described in the following section of the documentation.
 
 Following the firmware upload, solder rest of the components as listed below:
+
+* All the remaining resistors including **R5** - **R12**, **R15** - **R24**, **R25**, **R2** - **R4**.
+* All the remaining capacitors such as **C1**, **C2**, **C5**, and **C7**.
+* All the transistors such as **Q1** - **Q11**.
+* **U12** voltage regulator.
+* **Y1** - 32.768kHz crystal.
+* **FB1** and **J1**.
+* **J2** pin header.
+* Seven segment display units - **U2** to **U11**.
+* **BZ1** and **BT1**.
+
+
