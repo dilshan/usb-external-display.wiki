@@ -6,6 +6,8 @@ The compilation process is straightforward and it does not need any additional l
 
 There are a couple of methods available to upload firmware to the _STM32F103CBT6_ MCU. The most recommended approach is to use the [_ST-Link V2 Programmer & Emulator_](https://www.st.com/en/development-tools/st-link-v2.html). This module is designed to work with most of the _ST-Link V2 programmers_ and [clones](https://www.adafruit.com/product/2548). 
 
+![ICDP port](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/icdp-port.jpg)
+
 To flash the display module _ST-Link V2 programmer_ needs to connect with _ICDP_ port (**J2**). The wiring connections between _ICDP_ port (**J2**) and programmer are stated in the following table.
 
 | ICDP (J2) | ST-Link V2    |
