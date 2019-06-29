@@ -8,6 +8,13 @@ There are a couple of methods available to upload firmware to the _STM32F103CBT6
 
 To flash the display module _ST-Link V2 programmer_ needs to connect with _ICDP_ port (**J2**). The wiring connections between _ICDP_ port (**J2**) and programmer are stated in the following table.
 
+| ICDP (J2) | ST-Link V2    |
+|-----------|---------------|
+| 3.3V      | 3.3V (or 3V3) |
+| DATA      | SWDIO         |
+| CLK       | SWCLK         |
+| GND       | GND           |
+
 To upload the firmware, we suggest using _STM32 ST-LINK Utility_ (_STSW-LINK004_) software. This utility is available to download at [STSW-LINK004 product page at st.com](https://www.st.com/en/development-tools/stsw-link004.html).
 
 Once the connection is established use following steps to connect the display module with _ST-LINK Utility_ software:
