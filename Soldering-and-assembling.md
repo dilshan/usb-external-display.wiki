@@ -24,7 +24,7 @@ Following the firmware upload, solder rest of the components as listed below:
 * **U12** voltage regulator.
 * **Y1** - 32.768kHz crystal.
 * **FB1** and **J1**.
-* **J2** pin header.
+* **J3** pin header.
 * Seven segment display units - **U2** to **U11**.
 * **BZ1** and **BT1**.
 
