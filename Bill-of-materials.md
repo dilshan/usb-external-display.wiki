@@ -16,7 +16,7 @@ Following tables contain components needed to assemble the USB display module. T
 | BZ1                                                           | 12x 9.5 Buzzer                       | 1        |                  |
 | J1                                                            | USB female type B vertical connector | 1        |                  |
 | J2                                                            | 2.54mm - 4pin vertical pin header    | 1        |                  |
-| J3                                                            | 2.54mm - 4pin vertical pin header    | 1        |                  |
+| J3                                                            | 2.54mm - 2pin vertical pin header    | 1        |                  |
 
 ## Semiconductor components
 
