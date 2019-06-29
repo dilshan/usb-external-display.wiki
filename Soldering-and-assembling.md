@@ -30,4 +30,4 @@ Following the firmware upload, solder rest of the components as listed below:
 
 View of the completely welded module is quite similar to the following figure:
 
-[[images/assembled-board-top.jpg]]
+[[images/assembled-board-top-2.jpg]]
