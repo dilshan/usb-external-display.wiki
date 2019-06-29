@@ -1,4 +1,4 @@
-Following tables contain components required to assemble the USB display module. To overcome the PCB manufacturing cost and reduce the board size we employ many surface-mounted components into this module. 
+Following tables contain components needed to assemble the USB display module. To overcome the PCB manufacturing cost, and reduce the board size, we employ many surface-mounted components into this module.
 
 | Reference designator                                          | Value                                | Quantity | Notes            |
 |---------------------------------------------------------------|--------------------------------------|----------|------------------|
@@ -20,5 +20,12 @@ Following tables contain components required to assemble the USB display module.
 
 ## Semiconductor components
 
-This section contains a list of semiconductor components used in the USB display module. Most of these components can replace with substitute components.
+This section contains a list of semiconductor components used in the USB display module. Most of these components can replace with substitute components available the market.
+
+| Reference designator                          | Value         | Quantity | Package | Datasheet                                                             |
+|-----------------------------------------------|---------------|----------|---------|-----------------------------------------------------------------------|
+| Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11  | MMBT3904      | 11       | SOT-23  | https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf         |
+| U1                                            | STM32F103CBT6 | 1        | LQFP-48 | https://www.st.com/resource/en/datasheet/cd00161566.pdf               |
+| U2, U3, U4, U5, U6, U7, U8, U9, U10, U11, U12 | LTS-6780R     | 10       |         | http://datasheet.octopart.com/LTS-6780R-Lite-On-datasheet-7270056.pdf |
+| U12                                           | AMS1117-3.3   | 1        | SOT-223 | www.advanced-monolithic.com/pdf/ds1117.pdf                            |
 
