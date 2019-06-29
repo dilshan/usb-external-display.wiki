@@ -15,5 +15,7 @@ The parameters which we used to manufacture the PCB is in the below table:
 
 3D model of the PCB is illustrated below:
 
+[images/usb-external-module-pcb-render-front.png]
 
+[images/usb-external-module-pcb-render-back.png]
 
