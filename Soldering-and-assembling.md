@@ -28,5 +28,5 @@ Following the firmware upload, solder rest of the components as listed below:
 * Seven segment display units - **U2** to **U11**.
 * **BZ1** and **BT1**.
 
-View of the completely welded module is quite similar to the following figures:
+View of the completely welded module is quite similar to the following figure:
 
