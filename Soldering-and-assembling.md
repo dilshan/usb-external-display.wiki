@@ -14,7 +14,7 @@ During soldering try to solder small SMD components first. To overcome most of t
 * **J2** header.
 * **Y2** - 8.00MHz crystal.
 
-After soldering above components, connect "_ST-Link V2 programmer_" to the **J2** terminal and flash the **U1** MCU. The programming procedure is described in the following section of the documentation.
+After soldering above components, connect "[_ST-Link V2 programmer_](https://www.adafruit.com/product/2548)" to the **J2** terminal and flash the **U1** MCU. The programming procedure is described in the following section of the documentation.
 
 Following the firmware upload, solder rest of the components as listed below:
 
