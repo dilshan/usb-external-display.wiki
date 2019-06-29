@@ -20,7 +20,7 @@ Following the firmware upload, solder rest of the components as listed below:
 
 * All the remaining resistors including **R5** - **R12**, **R15** - **R24**, **R25**, **R2** - **R4**.
 * All the remaining capacitors such as **C1**, **C2**, **C5**, and **C7**.
-* All the transistors such as **Q1** - **Q11**.
+* All the transistors starting from **Q1** to **Q11**.
 * **U12** voltage regulator.
 * **Y1** - 32.768kHz crystal.
 * **FB1** and **J1**.
@@ -28,4 +28,5 @@ Following the firmware upload, solder rest of the components as listed below:
 * Seven segment display units - **U2** to **U11**.
 * **BZ1** and **BT1**.
 
+View of the completely welded module is quite similar to the following figures:
 
