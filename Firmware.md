@@ -2,3 +2,12 @@ The firmware of this display module is developed using _Atollic TrueStudio_, GCC
 
 The compilation process is straightforward and it does not need any additional libraries or configurations. For more details check the documentation of [_Atollic TrueStudio_](http://gotland.atollic.com/resources/manuals/8.0.0/Atollic_TrueSTUDIO_for_ARM_User_Guide.pdf) and [_STM32Cube_](https://www.st.com/content/st_com/en/stm32cube-ecosystem.html).
 
+### Uploading firmware to the STM32 MCU
+
+There are a couple of methods available to upload firmware to the _STM32F103CBT6_ MCU. The most recommended approach is to use the [_ST-Link V2 Programmer & Emulator_](https://www.st.com/en/development-tools/st-link-v2.html). This module is designed to work with most of the _ST-Link V2 programmers_ and [clones](https://www.adafruit.com/product/2548). 
+
+To flash the display module _ST-Link V2 programmer_ needs to connect with _ICDP_ port (**J2**). The wiring connections between _ICDP_ port (**J2**) and programmer are stated in the following table.
+
+To upload the firmware, we suggest using _STM32 ST-LINK Utility_ (_STSW-LINK004_) software. This utility is available to download at [STSW-LINK004 product page at st.com](https://www.st.com/en/development-tools/stsw-link004.html).
+
+Once the connection is established use following steps to connect the display module with _ST-LINK Utility_ software:
