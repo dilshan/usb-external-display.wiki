@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This project is about an open source, USB based, 10 digit seven segment display unit. This unit is specifically designed to work with _POS_ systems and banking applications. Initially, this system is developed to work with PC based _POS_ systems, and later it was modified to work with other applications.
+This project is about an open source, USB based, 10 digit seven segment display unit. This unit is specifically designed to work with _POS_ systems and banking applications. Initially, this system is developed to work with PC based systems, and later it was modified to work with other platforms and applications.
 
 To simplify the communication interface this unit is designed to emulate a COM port in the host terminal. Because of this feature, this module can work with many systems without having any additional device driver(s).
 
