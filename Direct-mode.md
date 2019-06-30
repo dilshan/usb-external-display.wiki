@@ -1,0 +1,1 @@
+In Direct mode display module show characters which arrives in its serial input buffer. This mode works with any serial terminal software which including _Minicom_, _Putty_, etc. 
