@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="24.5mm"
+   height="8.5000019mm"
+   viewBox="0 0 24.5 8.5000019"
+   version="1.1"
+   id="svg6437"
+   inkscape:version="0.92.4 (33fec40, 2019-01-16)"
+   sodipodi:docname="f6.svg">
+  <defs
+     id="defs6431" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.7"
+     inkscape:cx="182.40708"
+     inkscape:cy="-119.64362"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1853"
+     inkscape:window-height="1025"
+     inkscape:window-x="67"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata6434">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-33.107145,-72.011904)">
+    <g
+       transform="translate(-11.713942,-48.349249)"
+       id="g5586">
+      <rect
+         id="rect3719-5-73-9"
+         width="8"
+         height="8"
+         x="53.071087"
+         y="120.61115"
+         style="fill:#00ceff;fill-opacity:0.18848171;stroke:#000000;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         style="fill:#ffe600;fill-opacity:0.16230367;stroke:#000000;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         y="120.61115"
+         x="45.071087"
+         height="8"
+         width="8"
+         id="rect3719-59-1" />
+      <text
+         id="text3715-71-7"
+         y="125.90282"
+         x="46.582989"
+         style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+         xml:space="preserve"><tspan
+           style="font-size:3.52777767px;stroke-width:0.26458332"
+           y="125.90282"
+           x="46.582989"
+           id="tspan3713-1-4"
+           sodipodi:role="line">5E</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+         x="54.582989"
+         y="125.90282"
+         id="text3715-6-77-8"><tspan
+           sodipodi:role="line"
+           id="tspan3713-7-6-5"
+           x="54.582989"
+           y="125.90282"
+           style="font-size:3.52777767px;stroke-width:0.26458332">36</tspan></text>
+      <g
+         id="g4529-7-53"
+         transform="translate(10.0443,73.264429)">
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="52.538689"
+           y="52.63839"
+           id="text3715-71-8"><tspan
+             sodipodi:role="line"
+             id="tspan3713-1-8"
+             x="52.538689"
+             y="52.63839"
+             style="font-size:3.52777767px;stroke-width:0.26458332">V0</tspan></text>
+        <rect
+           id="rect3719-59-3"
+           width="8"
+           height="8"
+           x="51.026787"
+           y="47.346725"
+           style="fill:none;stroke:#000000;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+  </g>
+</svg>
