@@ -24,7 +24,23 @@ Update display of the module with the specified digit array.
 
 ***
 
+### Set system time
 
+Change the system time of the display module. 
 
+![5E|32|H0|M0|S0](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/api/f2.svg)
 
+**Function (Fn)**: 0x32
+
+**H0**: Hour in 24-hour format. Value of this byte must between 0 to 23.
+
+**M0**: Minute. Value of this byte must between 0 to 59.
+
+**S0**: Seconds. Value of this byte must between 0 to 59.
+
+***
+
+### Set system date
+
+Change the system date of the display module. This function is not available in version 1.0 firmware due to limitation of the STM32F103 series MCUs.
 
