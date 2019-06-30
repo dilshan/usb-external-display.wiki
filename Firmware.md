@@ -23,9 +23,22 @@ Once the physical connection is established use following steps to connect the d
 
 * Disconnect USB connection with the display board.
 * Launch _STM32 ST-LINK Utility_ and open _Target_ > _Setting_ window and adapter change settings as follows:
+
+| Option                  | Value              |
+|-------------------------|--------------------|
+| Port                    | SWD                |
+| Mode                    | Connect under rest |
+| Debug in low power mode | Enable             |
+| Reset mode              | Hardware reset     |
+
+![Settings window](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/st-link-settings.jpg)
+
 * Close the settings window.
-* Short-circuit (close) SW1 jumper with metal tweezer and press _Target_ > _Connect_ menu option in the _STM32 ST-LINK Utility_.
-* Release (open) SW1 jumper and then _STM32 ST-LINK Utility_ connects with the MCU.
+* Short-circuit (close) SW1 jumper with a metal tweezer and press _Target_ > _Connect_ menu option in the _STM32 ST-LINK Utility_.
+
+![SW1 jumper](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/reset-jumper.png)
+
+* Release (open) SW1 jumper and then _STM32 ST-LINK Utility_ should connect with the MCU.
 * Load compiled firmware into the _STM32 ST-LINK Utility_ using _File_ > _Open File..._ menu option.
 * Flash new firmware using _Target_ > _Program_ option. 
 * Disconnect _ST-Link V2 programmer_ from the board.
