@@ -8,4 +8,5 @@
    * [Direct mode](https://github.com/dilshan/usb-external-display/wiki/Direct-mode)
    * [API mode](https://github.com/dilshan/usb-external-display/wiki/API-mode)
 * [Schematic](https://github.com/dilshan/usb-external-display/blob/master/design/usb-external-monitor-schematic.pdf)
+* [Downloads](https://github.com/dilshan/usb-external-display/releases)
 * [License](https://github.com/dilshan/usb-external-display/wiki/License)
