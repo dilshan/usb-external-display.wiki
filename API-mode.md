@@ -76,6 +76,8 @@ Configure message to display on the idle state.
 
 **M0 - M9**: Character array to display on the idle state.
 
+***
+
 ### Set idle mode
 
 Configure idle mode.
