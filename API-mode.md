@@ -1,5 +1,7 @@
 This mode consists of 8 functions and all these functions are described below. 
 
+In API mode device accept instructions which start with a combination of header byte (0x5E) and function byte (Fn). 
+
 ***
 
 ### Clear display
