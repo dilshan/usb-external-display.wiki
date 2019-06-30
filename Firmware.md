@@ -19,4 +19,14 @@ To flash the display module _ST-Link V2 programmer_ needs to connect with _ICDP_
 
 To upload the firmware, we suggest using _STM32 ST-LINK Utility_ (_STSW-LINK004_) software. This utility is available to download at [STSW-LINK004 product page at st.com](https://www.st.com/en/development-tools/stsw-link004.html).
 
-Once the connection is established use following steps to connect the display module with _ST-LINK Utility_ software:
+Once the physical connection is established use following steps to connect the display module with _ST-LINK Utility_ software:
+
+* Disconnect USB connection with the display board.
+* Launch _STM32 ST-LINK Utility_ and open _Target_ > _Setting_ window and adapter change settings as follows:
+* Close the settings window.
+* Short-circuit (close) SW1 jumper with metal tweezer and press _Target_ > _Connect_ menu option in the _STM32 ST-LINK Utility_.
+* Release (open) SW1 jumper and then _STM32 ST-LINK Utility_ connects with the MCU.
+* Load compiled firmware into the _STM32 ST-LINK Utility_ using _File_ > _Open File..._ menu option.
+* Flash new firmware using _Target_ > _Program_ option. 
+* Disconnect _ST-Link V2 programmer_ from the board.
+
