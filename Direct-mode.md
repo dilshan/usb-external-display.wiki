@@ -4,5 +4,12 @@ In Direct mode display module show characters which arrives in its serial input 
 
 To work with this mode user need to configure serial terminal with correct device path/name. For example, in Linux based systems this display module is available in _**/dev/ttyACM**0_ or similar path. In Windows-based systems, this module can accessible using "_**COM**3_" or similar port name.
 
-In most cases, this device works fine with any baud rate and serial setting. By default, we suggest using standard 8-N-1 configuration to connect with this device.
+In most cases, this device operates with any baud rate and serial setting. By default, we suggest using standard 8-N-1 configuration to connect with this device.
 
+| Parameter  | Recommended value |
+|------------|-------------------|
+| Baud rate  | 115200            |
+| Start bit  | 1                 |
+| Data bit   | 8                 |
+| Parity bit | 0 (No)            |
+| Stop bit   | 1                 |
