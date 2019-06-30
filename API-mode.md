@@ -2,6 +2,19 @@ This mode consists of 8 functions and all these functions are described below.
 
 In API mode device accept instructions which start with a combination of header byte (0x5E) and function byte (Fn). 
 
+![5E|Fn](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/api/fn.svg)
+
+Following Python sample demonstrate how to display number 6174 using low-level API mode instruction.
+
+```python
+import serial
+
+device = serial.Serial('/dev/ttyACM0')
+if device.is_open:
+	device.write([94, 49, 54, 49, 55, 52, 0, 0, 0, 0, 0, 0])
+device.close()
+```
+
 ***
 
 ### Clear display
