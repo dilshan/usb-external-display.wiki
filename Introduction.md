@@ -8,7 +8,7 @@ To simplify the communication interface this unit is designed to emulate a COM p
 
 To extend the scope of this unit, it also comes with an option to switch between "_direct mode_" and "_API mode_". In "_direct mode_" application or host device can directly send characters to the display unit over the emulated serial communication channel.  
 
-The "_API mode_" is intended to provide more extensive features with this unit. All the "_API mode_" functionalities of this display module are described in the API documentation at github.com.
+The "_API mode_" is intended to provide more extensive features with this unit. All the "_API mode_" functionalities of this display module are described in the [API mode](https://github.com/dilshan/usb-external-display/wiki/API-mode) section of this documentation.
 
 This USB external display unit is designed around _STM32F103CB_ MCU. The firmware of this display unit operates with most of the _STM32F103_ series MCUs, which including _STM32F103C8T6_ based Blue Pill board.
 
