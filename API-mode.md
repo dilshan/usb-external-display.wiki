@@ -12,7 +12,7 @@ import serial
 device = serial.Serial('/dev/ttyACM0')
 if device.is_open:
 	device.write([94, 49, 54, 49, 55, 52, 0, 0, 0, 0, 0, 0])
-device.close()
+	device.close()
 ```
 
 ***
