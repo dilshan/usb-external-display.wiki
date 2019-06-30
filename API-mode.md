@@ -68,7 +68,7 @@ Switch module to the idle mode.
 
 ### Set idle message
 
-Configure message to display on idle state. 
+Configure message to display on the idle state. 
 
 ![5E|35|M0|M1|M2|M3|M4|M5|M6|M7|M8|M9](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/api/f5.svg)
 
@@ -93,3 +93,12 @@ Configure idle mode.
 | 2         | Display system date                        |
 | 3         | Display custom message                     |
 
+***
+
+### Bell
+
+Activate built-in buzzer.
+
+![5E|37](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/api/f7.svg)
+
+**Function (Fn)**: 0x37
