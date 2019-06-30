@@ -27,3 +27,5 @@ if device.is_open:
 	device.write(str.encode('-360'))
 	device.close()
 ```
+
+In "direct mode" line feed (0x0A) or carriage return (0x0D) characters clear the display. The bell character (0x07) can use to trigger the built-in speaker.
