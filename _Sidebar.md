@@ -1,5 +1,5 @@
 * [Home](https://github.com/dilshan/usb-external-display/wiki)
-* [Introduction](https://github.com/dilshan/usb-external-display/wiki/Introduction)
+   * [Introduction](https://github.com/dilshan/usb-external-display/wiki/Introduction)
 * [Bill of materials](https://github.com/dilshan/usb-external-display/wiki/Bill-of-materials)
 * [Printed circuit board](https://github.com/dilshan/usb-external-display/wiki/Printed-circuit-board)
 * [Soldering & assembling](https://github.com/dilshan/usb-external-display/wiki/Soldering-and-assembling)
