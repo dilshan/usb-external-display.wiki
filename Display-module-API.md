@@ -11,4 +11,4 @@ By default display unit is in "API mode". Closing the **J3** (EX.MODE) jumper ca
 Both of these modes are explained in detail on following sections of the documentation. 
 
 * Direct mode
-* API mode
+* [API mode](https://github.com/dilshan/usb-external-display/wiki/API-mode)
