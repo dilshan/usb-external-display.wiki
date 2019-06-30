@@ -13,3 +13,17 @@ In most cases, this device operates with any baud rate and serial setting. By de
 | Data bit   | 8                 |
 | Parity bit | 0 (No)            |
 | Stop bit   | 1                 |
+
+### Send data using serial APIs and libraries
+
+Following Python code demonstrate how to access the display module in "direct mode".
+
+```python
+import serial
+
+device = serial.Serial('/dev/ttyACM0')
+if device.is_open:
+	device.write(13)
+	device.write(str.encode('-360'))
+	device.close()
+```
