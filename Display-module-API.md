@@ -6,3 +6,4 @@ The "_API mode_" is intended to provide more extensive features with this unit.
 
 By default display unit is in "_API mode_". By closing the J3 jumper, the user can shift this module to the "_direct mode_".
 
+![ICDP port](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/icdp-port2.jpg)
