@@ -42,5 +42,54 @@ Change the system time of the display module.
 
 ### Set system date
 
-Change the system date of the display module. This function is not available in version 1.0 firmware due to limitation of the STM32F103 series MCUs.
+Change the system date of the display module. This function is not available in version 1.0 firmware due to the limitation of the STM32F103C series MCUs.
+
+![5E|33|D0|M0|Y0](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/api/f3.svg)
+
+**Function (Fn)**: 0x33
+
+**D0**: Date. Value of this byte must between 1 to 31.
+
+**M0**: Month. Value of this byte must between 1 to 12.
+
+**Y0**: Year as two digits number. Value of this byte must between 0 to 99.
+
+***
+
+### Switch to idle mode
+
+Switch module to the idle mode. 
+
+![5E|34](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/api/f4.svg)
+
+**Function (Fn)**: 0x34
+
+***
+
+### Set idle message
+
+Configure message to display on idle state. 
+
+![5E|35|M0|M1|M2|M3|M4|M5|M6|M7|M8|M9](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/api/f5.svg)
+
+**Function (Fn)**: 0x35
+
+**M0 - M9**: Character array to display on the idle state.
+
+### Set idle mode
+
+Configure idle mode.
+
+![5E|36|V0](https://raw.githubusercontent.com/wiki/dilshan/usb-external-display/images/api/f6.svg)
+
+**Function (Fn)**: 0x36
+
+**V0**: Idle mode value.
+
+| Mode (V0) | Description                                |
+|-----------|--------------------------------------------|
+| 0         | Clear display. (Maximum power saving mode) |
+| 1         | Display system time                        |
+| 2         | Display system date                        |
+| 3         | Display custom message                     |
 
