@@ -41,5 +41,5 @@ Once the physical connection is established use following steps to connect the d
 * Release (open) SW1 jumper and then _STM32 ST-LINK Utility_ should connect with the MCU.
 * Load compiled firmware into the _STM32 ST-LINK Utility_ using _File_ > _Open File..._ menu option.
 * Flash new firmware using _Target_ > _Program_ option. 
-* Disconnect _ST-Link V2 programmer_ from the board.
-
+* After the firmware update, disconnect ICDP link by clicking _Target_ > _Disconnect_.
+* Detach _ST-Link V2 programmer_ from the board.
