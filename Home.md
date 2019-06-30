@@ -4,7 +4,7 @@
 
 This document contains all the details of the USB display module, which including assembly details, firmware uploading, compilation, and API usage instructions with samples. 
 
-All the content of this document is licensed under a Creative Commons Attribution 4.0 International License.
+All the content of this document is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
 
 ### Contents
 
