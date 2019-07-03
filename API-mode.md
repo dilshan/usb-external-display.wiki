@@ -15,6 +15,8 @@ if device.is_open:
 	device.close()
 ```
 
+Python wrapper API for this mode is also available in [here](https://github.com/dilshan/usb-external-display-python)
+
 ***
 
 ### Clear display
@@ -105,7 +107,7 @@ Configure idle mode.
 
 | Mode (V0) | Description                                |
 |-----------|--------------------------------------------|
-| 0         | Clear display. (Maximum power saving mode) |
+| 0         | Clear display. (Maximum power-saving mode) |
 | 1         | Display system time                        |
 | 2         | Display system date                        |
 | 3         | Display custom message                     |
